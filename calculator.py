@@ -4,3 +4,4 @@ b=int(input("Enter number:"))
 print("Addition:",a+b)
 
 calculator()
+print("Welcome to my first Git project!")
