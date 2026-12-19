@@ -15,4 +15,5 @@ This is my first DevOps learning project.
 
 ## Author
 Shireen
+I am learning Git and GitHub
 
